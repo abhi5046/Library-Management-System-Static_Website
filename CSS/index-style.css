@@ -1,0 +1,159 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; 
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('/Images/Gemini_Generated_Image_hdhvwshdhvwshdhv.png'); 
+    background-size: cover;
+    background-position: center;
+    background-color: #2ab7ca; 
+}
+
+
+.login-card {
+    display: flex;
+    width: 750px;
+    height: 500px; 
+    border-radius: 30px; 
+    overflow: hidden; 
+    box-shadow: 0 10px 30px #00000033;
+    position: relative;
+}
+
+
+.login-panel,
+.signup-panel {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1;  
+}
+
+
+.login-panel {
+    background-color: #f0f8ff; 
+    color: #333;
+}
+
+
+.signup-panel {
+    background-color: #5ec8e2; 
+    color: white;
+    text-align: center;
+}
+
+
+.signup-content {
+    padding: 20px;
+}
+
+
+.login-panel h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.signup-content h2 {
+    font-size: 3em;
+    line-height: 1.1;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.signup-content p {
+    font-size: 1em;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+
+.login-panel form {
+    width: 100%;
+    max-width: 280px; 
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 25px; 
+    background-color: white;
+    font-size: 1em;
+    outline: none;
+    box-shadow: 0 2px 5px #0000000d;
+}
+
+.input-field::placeholder {
+    color: #aaa;
+}
+
+.signIn-prompt-btn,
+.signup-prompt-btn {
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+/* Sign In Button (Blue accent) */
+.signIn-prompt-btn {
+    width: 100%; /* Match input width */
+    background-color: #5ec8e2; /* Blue */
+    color: white;
+    margin-top: 10px;
+}
+
+.signIn-prompt-btn:hover {
+    background-color: #4a9eb3;
+}
+
+
+.signup-prompt-btn {
+    background-color: white;
+    color: #5ec8e2; 
+    min-width: 150px;
+}
+
+.signup-prompt-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.login-panel form {
+    position: relative;
+}
+
+.login-panel form a {
+    color: #6a6a6a;
+    font-size: 0.9em;
+    align-self: flex-start;
+    margin-bottom: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#LMS{
+    color: #2ab7ca;
+    padding-right: 10%;
+    font-size: 219%;
+    font-weight: 900;
+}
+

@@ -1,0 +1,124 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#navbar{
+    padding-top: 10px;
+    width: 100%;
+    height: 100px;
+    background: #2ab7ca;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+#logo-image{
+    width: 100px;
+    height: 80px;
+}
+#logo-container{
+    display: inline;
+    vertical-align: middle;
+}
+#navbar-links{
+    display: inline;
+    vertical-align: middle;
+    margin-left: 50px;
+}
+#navbar-links a{
+    margin-right: 5px;
+    text-decoration: none;
+    padding: 15px 25px;
+    transition: background 300ms;
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: 50;
+    border-radius: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#navbar-links a:hover{
+    background: white;
+    color: #2ab7ca;
+}
+#welcome-note-container{
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+}
+#welcome-note-container h1{
+    color: #2ab7ca;
+    font-family: 'Times New Roman', Times, serif;
+}
+#welcome-note-container p{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 26px;
+}
+#welcome-note-container button{
+    width: 180px;
+    height: 50px;
+    background: #2ab7ca;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#welcome-note-container button:hover{
+    background: #0c5761;
+    color: white;
+    border: none;
+}
+#description-container{
+    margin: 20px auto;
+    width: 100%;
+    height: 355px;
+    display: flex;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+
+#description-container .section {
+    width: 33.33%;
+    height: inherit;
+    text-align: center;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px #0000001a;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#description-container .section button {
+    width: 120px;
+    height: 40px;
+    background: #2ab7ca;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px auto;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#description-container .section button:hover {
+    background: #0c5761;
+}
+
+#description-container .section img {
+    margin: 10px auto;
+    border-radius: 8px;
+}
+
+#description-container .section p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+#description-container .section h1 {
+    color: #2ab7ca;
+    margin-bottom: 10px;
+}

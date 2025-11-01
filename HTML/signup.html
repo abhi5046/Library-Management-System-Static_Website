@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="/CSS/signup-style.css">
+</head>
+
+<body>
+    <div class="signup-card">
+        <h1>Sign Up</h1>
+        <form onsubmit="">
+            <input type="email" placeholder="Email" class="input-field" id="email-field">
+            <input type="text" placeholder="Full Name" class="input-field" id="name-field">
+            <input type="text" placeholder="phone" class="input-field" id="phone-field">
+            <div id="r-button">
+                <label for="">Status:</label>
+                Active :<input type="radio" name="status" value="Active">
+                Inactive:<input type="radio" name="status" value="Inactive">
+            </div>
+            <input type="password" placeholder="Password" class="input-field" id="password-field">
+            <button type="submit" class="signIn-prompt-btn">SignUp</button>
+            <a href="index.html" class="login-link"><button type="button" class="signIn-prompt-btn">LogIn</button></a>
+        </form>
+
+    </div>
+    <script>
+        document.querySelector('form').addEventListener('submit', function (e) {
+            e.preventDefault(); 
+
+            
+            const email = document.getElementById('email-field').value;
+            const fullName = document.getElementById('name-field').value;
+            const phone = document.getElementById('phone-field').value;
+            const password = document.getElementById('password-field').value;
+            
+            
+
+            
+            const userData = {
+                email: email,
+                fullName: fullName,
+                phone: phone,
+                password: password 
+            };
+
+            
+            const userDataString = JSON.stringify(userData);
+
+           
+            localStorage.setItem(email, userDataString);
+
+            alert("Member Added Successfully and data saved to Local Storage!");
+        });
+       
+    </script>
+</body>
+
+</html>

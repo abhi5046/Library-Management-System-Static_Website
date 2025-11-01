@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment | Library Management System</title>
+  <link rel="stylesheet" href="/CSS/payment.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <div class="left-box">
+        <h2>Payment Details</h2>
+        <form>
+          <label for="userid">User Name / ID</label>
+          <input type="text" id="userid" name="userid" placeholder="Enter User Name or ID" required>
+
+          <label for="amount">Amount</label>
+          <input type="number" id="amount" name="amount" placeholder="Enter Amount" required>
+
+          <label for="paymentdate">Payment Date</label>
+          <input type="date" id="paymentdate" name="paymentdate" required>
+
+          <label for="method">Payment Method</label>
+          <label for="status">Status</label>
+          <select id="status" name="status" required>
+            <option value="">Select Status</option>
+            <option value="paid">Paid</option>
+            <option value="pending">Pending</option>
+            <option value="failed">Failed</option>
+          </select>
+
+          <button type="submit">Submit Payment</button>
+        </form>
+      </div>
+
+      <div class="right-box">
+        <h2>Manage Payments</h2>
+        <p>Track and manage all library payments securely and efficiently.</p>
+        <!-- <a href="paymentlist.html"><button>View All Payments</button></a> -->
+      </div>
+    </div>
+  </div>
+</body>
+</html>

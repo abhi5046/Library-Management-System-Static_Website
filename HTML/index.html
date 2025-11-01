@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="/CSS/index-style.css">
+</head>
+
+<body>
+    <h1 id="LMS">Library Management System</h1>
+    <div class="login-card">
+        <div class="login-panel">
+            <h1>Sign In</h1>
+            <form>
+                <input type="email" placeholder="email" class="input-field">
+                <input type="password" placeholder="Password" class="input-field">
+                <button type="submit" class="signIn-prompt-btn">Login</button>
+            </form>
+        </div>
+
+
+        <div class="signup-panel">
+            <div class="signup-content">
+                <h2>Create, <br> Account!</h2>
+                <p>Sign up if you still don't have an account...</p>
+                <a href="signup.html"><button class="signup-prompt-btn" >Sign Up</button></a> 
+            </div>
+        </div>
+        
+    </div>
+    
+     <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            
+            const email = document.querySelector('input[type="email"]').value;
+            const password = document.querySelector('input[type="password"]').value;
+            
+            if (email === 'admin@email.com' && password === 'admin') {
+                window.location.href = 'AdminPage.html'; 
+            } else {
+                window.location.href = 'book-catlog.html'; 
+            }
+        });
+    </script>
+</body>
+
+</html>

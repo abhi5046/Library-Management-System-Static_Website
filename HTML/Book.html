@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Entry | Library Management System</title>
+  <link rel="stylesheet" href="/CSS/book.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <div class="left-box">
+        <h2>Add New Book</h2>
+        <form>
+          <label for="title">Book Title</label>
+          <input type="text" id="title" name="title" placeholder="Enter book title" required>
+
+          <label for="author">Author</label>
+          <input type="text" id="author" name="author" placeholder="Enter author name" required>
+
+          <label for="category">Category</label>
+          <input type="text" id="category" name="category" placeholder="Enter book category" required>
+
+          <label for="price">Price (₹)</label>
+          <input type="text" id="price" name="price" placeholder="Enter price" required>
+
+          <button type="submit">Add Book</button>
+        </form>
+      </div>
+
+      <div class="right-box">
+        <h2>Manage Books</h2>
+        <p>Keep your library updated by adding, viewing, or editing book details.</p>
+        <a href="view-book.html"><button>View All Books</button></a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
